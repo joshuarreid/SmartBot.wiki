@@ -1,0 +1,3 @@
+### What is SmartBot?
+
+SmartBot is a [GroupMe](https://web.groupme.com) chatbot that can complete commands that can be sent in a group chat. Initially, the SmartBot project began as a bot that could perform various tasks for my fraternity group chat such as create shopping lists, keep inventory, and set reminders for calendar events. After realizing the potential of this Bot as a front-end for my other personal projects, the project focus shifted to becoming a dynamic platform for future project implementation. 
